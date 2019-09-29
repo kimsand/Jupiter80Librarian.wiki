@@ -1,0 +1,1 @@
+The Jupiter-80 Librarian does not collect information, private or otherwise, in any way or form. Nor does it track or monitor any usage of the app. Neither does it serve any form of advertisement or attempt to monetise on its users.
